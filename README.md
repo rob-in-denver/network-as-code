@@ -119,6 +119,12 @@ A further lab covers 802.1Q tunneling (QinQ) with six edge sites, `dot1q-tunnel`
 
 A related lab keeps the QinQ access edge but terminates three customers (CUST-A, CUST-B, CUST-C) into separate MPLS L3VPN VRFs that reuse the same IPv4 plan, with isolation tests for every customer pair. It ships as a build-from-scratch start, a troubleshooting copy and a solved copy, and is summarised in [docs/qinq-vrf-cml-lab.md](docs/qinq-vrf-cml-lab.md).
 
+Three newer QinQ variants are published as **student (start) editions** under [cml-labs/](cml-labs/): each has the CML start YAML, the start configs, the addressing plan, the topology and a student workbook. Solved labs, solution configs and grader output are not published, and pre-shared keys are written as `<PSK>`.
+
+- [cml-labs/qinq-vrf-ctag](cml-labs/qinq-vrf-ctag/) - one C-tag and one broadcast domain per customer, VRFs on PE1.
+- [cml-labs/qinq-vrf-dmvpn](cml-labs/qinq-vrf-dmvpn/) - S-tag per spoke, aggregate BDI per customer, DMVPN phase 3 hub with a zone-based firewall.
+- [cml-labs/qinq-vrf-dmvpn-dualpe](cml-labs/qinq-vrf-dmvpn-dualpe/) - two C-tags per spoke on two planes, L3 underlay on PE1/PE2, eBGP VPNv4 to dual hubs, VRF-separated overlays with a firewalled VASI link, and hub failover.
+
 ## Secrets
 
 The rendered IOS-XE and SD-WAN configs contain `REDACTED-FROM-VAULT` for PSK, NHRP authentication, and SD-WAN OTP values. That string is not a key. Tests fail if a config contains `password`, `secret`, `cisco123`, or a pre-shared key other than the placeholder.

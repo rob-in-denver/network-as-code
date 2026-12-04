@@ -1,0 +1,16 @@
+customer,node,s_tag,c_tag,underlay_if,underlay_ip,vrf,tunnel_if,tunnel_ip,lan,access_port
+A,PE1,511-513,101,BDI101 (bridge-domain 101),10.0.100.1/24,CUST-A,,,,Et0/0 EFPs + Et0/1 EFP
+A,HUB,,101,GigabitEthernet1.101,10.0.100.254/24,UL-A (fVRF),Tunnel101,172.31.101.1/24,,PE1 Et0/1
+A,A1,511,101,Ethernet0/0.101,10.0.100.2/24,(global),Tunnel0,172.31.101.2/24,10.101.1.0/24,SW1 Ethernet0/0
+A,A2,512,101,Ethernet0/0.101,10.0.100.3/24,(global),Tunnel0,172.31.101.3/24,10.101.2.0/24,SW2 Ethernet0/0
+A,A3,513,101,Ethernet0/0.101,10.0.100.4/24,(global),Tunnel0,172.31.101.4/24,10.101.3.0/24,SW3 Ethernet0/0
+B,PE1,521-523,102,BDI102 (bridge-domain 102),10.0.200.1/24,CUST-B,,,,Et0/0 EFPs + Et0/1 EFP
+B,HUB,,102,GigabitEthernet1.102,10.0.200.254/24,UL-B (fVRF),Tunnel102,172.31.102.1/24,,PE1 Et0/1
+B,B1,521,102,Ethernet0/0.102,10.0.200.2/24,(global),Tunnel0,172.31.102.2/24,10.102.1.0/24,SW1 Ethernet0/1
+B,B2,522,102,Ethernet0/0.102,10.0.200.3/24,(global),Tunnel0,172.31.102.3/24,10.102.2.0/24,SW2 Ethernet0/1
+B,B3,523,102,Ethernet0/0.102,10.0.200.4/24,(global),Tunnel0,172.31.102.4/24,10.102.3.0/24,SW3 Ethernet0/1
+C,PE1,531-533,103,BDI103 (bridge-domain 103),10.3.199.1/24,CUST-C,,,,Et0/0 EFPs + Et0/1 EFP
+C,HUB,,103,GigabitEthernet1.103,10.3.199.254/24,UL-C (fVRF),Tunnel103,172.31.103.1/24,,PE1 Et0/1
+C,C1,531,103,Ethernet0/0.103,10.3.199.2/24,(global),Tunnel0,172.31.103.2/24,10.103.1.0/24,SW1 Ethernet0/2
+C,C2,532,103,Ethernet0/0.103,10.3.199.3/24,(global),Tunnel0,172.31.103.3/24,10.103.2.0/24,SW2 Ethernet0/2
+C,C3,533,103,Ethernet0/0.103,10.3.199.4/24,(global),Tunnel0,172.31.103.4/24,10.103.3.0/24,SW3 Ethernet0/2

@@ -2,6 +2,7 @@
 extends: default
 ignore: |
   .venv
+  cml-labs/
 rules:
   line-length: disable
   truthy: disable

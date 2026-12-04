@@ -1,0 +1,13 @@
+customer,vrf,rd,s_tag,c_tag,subnet,node,interface,ip,site_lan,access_switch_port
+A,CUST-A,65000:101,501,101,10.0.100.0/24,PE1,Ethernet0/0.101,10.0.100.1,,AGG Ethernet0/0 (trunk)
+A,(global),,501,101,10.0.100.0/24,A1,Ethernet0/0.101,10.0.100.2,192.168.1.0/24,SW1 Ethernet0/0 (dot1q-tunnel)
+A,(global),,501,101,10.0.100.0/24,A2,Ethernet0/0.101,10.0.100.3,192.168.2.0/24,SW2 Ethernet0/0 (dot1q-tunnel)
+A,(global),,501,101,10.0.100.0/24,A3,Ethernet0/0.101,10.0.100.4,192.168.3.0/24,SW3 Ethernet0/0 (dot1q-tunnel)
+B,CUST-B,65000:102,502,102,10.0.200.0/24,PE1,Ethernet0/0.102,10.0.200.1,,AGG Ethernet0/0 (trunk)
+B,(global),,502,102,10.0.200.0/24,B1,Ethernet0/0.102,10.0.200.2,192.168.1.0/24,SW1 Ethernet0/1 (dot1q-tunnel)
+B,(global),,502,102,10.0.200.0/24,B2,Ethernet0/0.102,10.0.200.3,192.168.2.0/24,SW2 Ethernet0/1 (dot1q-tunnel)
+B,(global),,502,102,10.0.200.0/24,B3,Ethernet0/0.102,10.0.200.4,192.168.3.0/24,SW3 Ethernet0/1 (dot1q-tunnel)
+C,CUST-C,65000:103,503,103,10.3.199.0/24,PE1,Ethernet0/0.103,10.3.199.1,,AGG Ethernet0/0 (trunk)
+C,(global),,503,103,10.3.199.0/24,C1,Ethernet0/0.103,10.3.199.2,192.168.1.0/24,SW1 Ethernet0/2 (dot1q-tunnel)
+C,(global),,503,103,10.3.199.0/24,C2,Ethernet0/0.103,10.3.199.3,192.168.2.0/24,SW2 Ethernet0/2 (dot1q-tunnel)
+C,(global),,503,103,10.3.199.0/24,C3,Ethernet0/0.103,10.3.199.4,192.168.3.0/24,SW3 Ethernet0/2 (dot1q-tunnel)
