@@ -125,6 +125,12 @@ Three newer QinQ variants are published as **student (start) editions** under [c
 - [cml-labs/qinq-vrf-dmvpn](cml-labs/qinq-vrf-dmvpn/) - S-tag per spoke, aggregate BDI per customer, DMVPN phase 3 hub with a zone-based firewall.
 - [cml-labs/qinq-vrf-dmvpn-dualpe](cml-labs/qinq-vrf-dmvpn-dualpe/) - two C-tags per spoke on two planes, L3 underlay on PE1/PE2, eBGP VPNv4 to dual hubs, VRF-separated overlays with a firewalled VASI link, and hub failover.
 
+Three VXLAN multi-link labs are published the same way, as **student (start) editions**: three sites reach two data centres over eight tagged uplinks per site, with two unique 802.1Q tags per uplink (the odd tag to DC1, the even tag to DC2), and the design scales to 20 uplinks.
+
+- [cml-labs/vxlan-multilink-ecmp](cml-labs/vxlan-multilink-ecmp/) - one Cat8000v CE and one site switch per site, 8 uplinks, static VXLAN overlay (VNI 10100), per-flow ECMP across the tagged /30s.
+- [cml-labs/vxlan-multilink-ecmp-dualce](cml-labs/vxlan-multilink-ecmp-dualce/) - two Cat8000v CEs and two site switches per site (4 uplinks per switch), routed site edge with two HSRP groups, VNI 10100 as a routed transit.
+- [cml-labs/vxlan-multilink-evpn-vpc](cml-labs/vxlan-multilink-evpn-vpc/) - a Nexus 9300v vPC pair per site, BGP EVPN, a stretched L2VNI 10100 and an L3VNI 50000 with an anycast gateway. Device login passwords are written as `<PASSWORD>`.
+
 ## Secrets
 
 The rendered IOS-XE and SD-WAN configs contain `REDACTED-FROM-VAULT` for PSK, NHRP authentication, and SD-WAN OTP values. That string is not a key. Tests fail if a config contains `password`, `secret`, `cisco123`, or a pre-shared key other than the placeholder.

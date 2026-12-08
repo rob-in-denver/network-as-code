@@ -1,0 +1,93 @@
+site,uplink,switch,sw_port,agg_port,tag,dest_dc,subnet,ce,ce_if,ce_ip,dc_node,dc_if,dc_ip,agg_trunk_to_dc
+1,1,SW1A,Ethernet1/0,AGG1 Ethernet1/0,101,DC1,10.101.1.0/30,CE1A,GigabitEthernet1.101,10.101.1.1,DC1,GigabitEthernet1.101,10.101.1.2,AGG1 Ethernet0/0
+1,1,SW1A,Ethernet1/0,AGG1 Ethernet1/0,102,DC2,10.101.2.0/30,CE1A,GigabitEthernet1.102,10.101.2.1,DC2,GigabitEthernet1.102,10.101.2.2,AGG1 Ethernet0/1
+1,2,SW1A,Ethernet1/1,AGG1 Ethernet1/1,103,DC1,10.101.3.0/30,CE1A,GigabitEthernet1.103,10.101.3.1,DC1,GigabitEthernet1.103,10.101.3.2,AGG1 Ethernet0/0
+1,2,SW1A,Ethernet1/1,AGG1 Ethernet1/1,104,DC2,10.101.4.0/30,CE1A,GigabitEthernet1.104,10.101.4.1,DC2,GigabitEthernet1.104,10.101.4.2,AGG1 Ethernet0/1
+1,3,SW1A,Ethernet1/2,AGG1 Ethernet1/2,105,DC1,10.101.5.0/30,CE1A,GigabitEthernet1.105,10.101.5.1,DC1,GigabitEthernet1.105,10.101.5.2,AGG1 Ethernet0/0
+1,3,SW1A,Ethernet1/2,AGG1 Ethernet1/2,106,DC2,10.101.6.0/30,CE1A,GigabitEthernet1.106,10.101.6.1,DC2,GigabitEthernet1.106,10.101.6.2,AGG1 Ethernet0/1
+1,4,SW1A,Ethernet1/3,AGG1 Ethernet1/3,107,DC1,10.101.7.0/30,CE1A,GigabitEthernet1.107,10.101.7.1,DC1,GigabitEthernet1.107,10.101.7.2,AGG1 Ethernet0/0
+1,4,SW1A,Ethernet1/3,AGG1 Ethernet1/3,108,DC2,10.101.8.0/30,CE1A,GigabitEthernet1.108,10.101.8.1,DC2,GigabitEthernet1.108,10.101.8.2,AGG1 Ethernet0/1
+1,5,SW1B,Ethernet1/0,AGG1 Ethernet2/0,109,DC1,10.101.9.0/30,CE1B,GigabitEthernet1.109,10.101.9.1,DC1,GigabitEthernet1.109,10.101.9.2,AGG1 Ethernet0/0
+1,5,SW1B,Ethernet1/0,AGG1 Ethernet2/0,110,DC2,10.101.10.0/30,CE1B,GigabitEthernet1.110,10.101.10.1,DC2,GigabitEthernet1.110,10.101.10.2,AGG1 Ethernet0/1
+1,6,SW1B,Ethernet1/1,AGG1 Ethernet2/1,111,DC1,10.101.11.0/30,CE1B,GigabitEthernet1.111,10.101.11.1,DC1,GigabitEthernet1.111,10.101.11.2,AGG1 Ethernet0/0
+1,6,SW1B,Ethernet1/1,AGG1 Ethernet2/1,112,DC2,10.101.12.0/30,CE1B,GigabitEthernet1.112,10.101.12.1,DC2,GigabitEthernet1.112,10.101.12.2,AGG1 Ethernet0/1
+1,7,SW1B,Ethernet1/2,AGG1 Ethernet2/2,113,DC1,10.101.13.0/30,CE1B,GigabitEthernet1.113,10.101.13.1,DC1,GigabitEthernet1.113,10.101.13.2,AGG1 Ethernet0/0
+1,7,SW1B,Ethernet1/2,AGG1 Ethernet2/2,114,DC2,10.101.14.0/30,CE1B,GigabitEthernet1.114,10.101.14.1,DC2,GigabitEthernet1.114,10.101.14.2,AGG1 Ethernet0/1
+1,8,SW1B,Ethernet1/3,AGG1 Ethernet2/3,115,DC1,10.101.15.0/30,CE1B,GigabitEthernet1.115,10.101.15.1,DC1,GigabitEthernet1.115,10.101.15.2,AGG1 Ethernet0/0
+1,8,SW1B,Ethernet1/3,AGG1 Ethernet2/3,116,DC2,10.101.16.0/30,CE1B,GigabitEthernet1.116,10.101.16.1,DC2,GigabitEthernet1.116,10.101.16.2,AGG1 Ethernet0/1
+2,1,SW2A,Ethernet1/0,AGG2 Ethernet1/0,201,DC1,10.102.1.0/30,CE2A,GigabitEthernet1.201,10.102.1.1,DC1,GigabitEthernet2.201,10.102.1.2,AGG2 Ethernet0/0
+2,1,SW2A,Ethernet1/0,AGG2 Ethernet1/0,202,DC2,10.102.2.0/30,CE2A,GigabitEthernet1.202,10.102.2.1,DC2,GigabitEthernet2.202,10.102.2.2,AGG2 Ethernet0/1
+2,2,SW2A,Ethernet1/1,AGG2 Ethernet1/1,203,DC1,10.102.3.0/30,CE2A,GigabitEthernet1.203,10.102.3.1,DC1,GigabitEthernet2.203,10.102.3.2,AGG2 Ethernet0/0
+2,2,SW2A,Ethernet1/1,AGG2 Ethernet1/1,204,DC2,10.102.4.0/30,CE2A,GigabitEthernet1.204,10.102.4.1,DC2,GigabitEthernet2.204,10.102.4.2,AGG2 Ethernet0/1
+2,3,SW2A,Ethernet1/2,AGG2 Ethernet1/2,205,DC1,10.102.5.0/30,CE2A,GigabitEthernet1.205,10.102.5.1,DC1,GigabitEthernet2.205,10.102.5.2,AGG2 Ethernet0/0
+2,3,SW2A,Ethernet1/2,AGG2 Ethernet1/2,206,DC2,10.102.6.0/30,CE2A,GigabitEthernet1.206,10.102.6.1,DC2,GigabitEthernet2.206,10.102.6.2,AGG2 Ethernet0/1
+2,4,SW2A,Ethernet1/3,AGG2 Ethernet1/3,207,DC1,10.102.7.0/30,CE2A,GigabitEthernet1.207,10.102.7.1,DC1,GigabitEthernet2.207,10.102.7.2,AGG2 Ethernet0/0
+2,4,SW2A,Ethernet1/3,AGG2 Ethernet1/3,208,DC2,10.102.8.0/30,CE2A,GigabitEthernet1.208,10.102.8.1,DC2,GigabitEthernet2.208,10.102.8.2,AGG2 Ethernet0/1
+2,5,SW2B,Ethernet1/0,AGG2 Ethernet2/0,209,DC1,10.102.9.0/30,CE2B,GigabitEthernet1.209,10.102.9.1,DC1,GigabitEthernet2.209,10.102.9.2,AGG2 Ethernet0/0
+2,5,SW2B,Ethernet1/0,AGG2 Ethernet2/0,210,DC2,10.102.10.0/30,CE2B,GigabitEthernet1.210,10.102.10.1,DC2,GigabitEthernet2.210,10.102.10.2,AGG2 Ethernet0/1
+2,6,SW2B,Ethernet1/1,AGG2 Ethernet2/1,211,DC1,10.102.11.0/30,CE2B,GigabitEthernet1.211,10.102.11.1,DC1,GigabitEthernet2.211,10.102.11.2,AGG2 Ethernet0/0
+2,6,SW2B,Ethernet1/1,AGG2 Ethernet2/1,212,DC2,10.102.12.0/30,CE2B,GigabitEthernet1.212,10.102.12.1,DC2,GigabitEthernet2.212,10.102.12.2,AGG2 Ethernet0/1
+2,7,SW2B,Ethernet1/2,AGG2 Ethernet2/2,213,DC1,10.102.13.0/30,CE2B,GigabitEthernet1.213,10.102.13.1,DC1,GigabitEthernet2.213,10.102.13.2,AGG2 Ethernet0/0
+2,7,SW2B,Ethernet1/2,AGG2 Ethernet2/2,214,DC2,10.102.14.0/30,CE2B,GigabitEthernet1.214,10.102.14.1,DC2,GigabitEthernet2.214,10.102.14.2,AGG2 Ethernet0/1
+2,8,SW2B,Ethernet1/3,AGG2 Ethernet2/3,215,DC1,10.102.15.0/30,CE2B,GigabitEthernet1.215,10.102.15.1,DC1,GigabitEthernet2.215,10.102.15.2,AGG2 Ethernet0/0
+2,8,SW2B,Ethernet1/3,AGG2 Ethernet2/3,216,DC2,10.102.16.0/30,CE2B,GigabitEthernet1.216,10.102.16.1,DC2,GigabitEthernet2.216,10.102.16.2,AGG2 Ethernet0/1
+3,1,SW3A,Ethernet1/0,AGG3 Ethernet1/0,301,DC1,10.103.1.0/30,CE3A,GigabitEthernet1.301,10.103.1.1,DC1,GigabitEthernet3.301,10.103.1.2,AGG3 Ethernet0/0
+3,1,SW3A,Ethernet1/0,AGG3 Ethernet1/0,302,DC2,10.103.2.0/30,CE3A,GigabitEthernet1.302,10.103.2.1,DC2,GigabitEthernet3.302,10.103.2.2,AGG3 Ethernet0/1
+3,2,SW3A,Ethernet1/1,AGG3 Ethernet1/1,303,DC1,10.103.3.0/30,CE3A,GigabitEthernet1.303,10.103.3.1,DC1,GigabitEthernet3.303,10.103.3.2,AGG3 Ethernet0/0
+3,2,SW3A,Ethernet1/1,AGG3 Ethernet1/1,304,DC2,10.103.4.0/30,CE3A,GigabitEthernet1.304,10.103.4.1,DC2,GigabitEthernet3.304,10.103.4.2,AGG3 Ethernet0/1
+3,3,SW3A,Ethernet1/2,AGG3 Ethernet1/2,305,DC1,10.103.5.0/30,CE3A,GigabitEthernet1.305,10.103.5.1,DC1,GigabitEthernet3.305,10.103.5.2,AGG3 Ethernet0/0
+3,3,SW3A,Ethernet1/2,AGG3 Ethernet1/2,306,DC2,10.103.6.0/30,CE3A,GigabitEthernet1.306,10.103.6.1,DC2,GigabitEthernet3.306,10.103.6.2,AGG3 Ethernet0/1
+3,4,SW3A,Ethernet1/3,AGG3 Ethernet1/3,307,DC1,10.103.7.0/30,CE3A,GigabitEthernet1.307,10.103.7.1,DC1,GigabitEthernet3.307,10.103.7.2,AGG3 Ethernet0/0
+3,4,SW3A,Ethernet1/3,AGG3 Ethernet1/3,308,DC2,10.103.8.0/30,CE3A,GigabitEthernet1.308,10.103.8.1,DC2,GigabitEthernet3.308,10.103.8.2,AGG3 Ethernet0/1
+3,5,SW3B,Ethernet1/0,AGG3 Ethernet2/0,309,DC1,10.103.9.0/30,CE3B,GigabitEthernet1.309,10.103.9.1,DC1,GigabitEthernet3.309,10.103.9.2,AGG3 Ethernet0/0
+3,5,SW3B,Ethernet1/0,AGG3 Ethernet2/0,310,DC2,10.103.10.0/30,CE3B,GigabitEthernet1.310,10.103.10.1,DC2,GigabitEthernet3.310,10.103.10.2,AGG3 Ethernet0/1
+3,6,SW3B,Ethernet1/1,AGG3 Ethernet2/1,311,DC1,10.103.11.0/30,CE3B,GigabitEthernet1.311,10.103.11.1,DC1,GigabitEthernet3.311,10.103.11.2,AGG3 Ethernet0/0
+3,6,SW3B,Ethernet1/1,AGG3 Ethernet2/1,312,DC2,10.103.12.0/30,CE3B,GigabitEthernet1.312,10.103.12.1,DC2,GigabitEthernet3.312,10.103.12.2,AGG3 Ethernet0/1
+3,7,SW3B,Ethernet1/2,AGG3 Ethernet2/2,313,DC1,10.103.13.0/30,CE3B,GigabitEthernet1.313,10.103.13.1,DC1,GigabitEthernet3.313,10.103.13.2,AGG3 Ethernet0/0
+3,7,SW3B,Ethernet1/2,AGG3 Ethernet2/2,314,DC2,10.103.14.0/30,CE3B,GigabitEthernet1.314,10.103.14.1,DC2,GigabitEthernet3.314,10.103.14.2,AGG3 Ethernet0/1
+3,8,SW3B,Ethernet1/3,AGG3 Ethernet2/3,315,DC1,10.103.15.0/30,CE3B,GigabitEthernet1.315,10.103.15.1,DC1,GigabitEthernet3.315,10.103.15.2,AGG3 Ethernet0/0
+3,8,SW3B,Ethernet1/3,AGG3 Ethernet2/3,316,DC2,10.103.16.0/30,CE3B,GigabitEthernet1.316,10.103.16.1,DC2,GigabitEthernet3.316,10.103.16.2,AGG3 Ethernet0/1
+
+node,interface,ip,role
+CE1A,Loopback0,10.255.1.1/32,VTEP + OSPF 1 router-id (global underlay)
+CE1B,Loopback0,10.255.1.2/32,VTEP + OSPF 1 router-id (global underlay)
+CE2A,Loopback0,10.255.2.1/32,VTEP + OSPF 1 router-id (global underlay)
+CE2B,Loopback0,10.255.2.2/32,VTEP + OSPF 1 router-id (global underlay)
+CE3A,Loopback0,10.255.3.1/32,VTEP + OSPF 1 router-id (global underlay)
+CE3B,Loopback0,10.255.3.2/32,VTEP + OSPF 1 router-id (global underlay)
+DC1,Loopback0,10.255.0.11/32,VTEP + OSPF 1 router-id (global underlay)
+DC2,Loopback0,10.255.0.12/32,VTEP + OSPF 1 router-id (global underlay)
+CE1A,BDI100,172.31.0.11/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 0)"
+CE1B,BDI100,172.31.0.12/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 0)"
+CE2A,BDI100,172.31.0.21/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 0)"
+CE2B,BDI100,172.31.0.22/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 0)"
+CE3A,BDI100,172.31.0.31/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 0)"
+CE3B,BDI100,172.31.0.32/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 0)"
+DC1,BDI100,172.31.0.101/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 255, DR/BDR)"
+DC2,BDI100,172.31.0.102/24,"VRF OVL, VNI 10100 routed transit, OSPF 2 (priority 254, DR/BDR)"
+DC1,GigabitEthernet4,10.199.0.1/30,"DCI, OSPF cost 1"
+DC1,GigabitEthernet5,172.16.101.1/24,"VRF OVL, server LAN gateway"
+DC2,GigabitEthernet4,10.199.0.2/30,"DCI, OSPF cost 1"
+DC2,GigabitEthernet5,172.16.102.1/24,"VRF OVL, server LAN gateway"
+CE1A,GigabitEthernet2,172.16.10.2/24,"VRF OVL, site LAN"
+CE1B,GigabitEthernet2,172.16.10.3/24,"VRF OVL, site LAN"
+HSRP site 1 group 1,GigabitEthernet2,172.16.10.1,"VIP, active CE1A (priority 110), standby CE1B; gateway of H11"
+HSRP site 1 group 2,GigabitEthernet2,172.16.10.254,"VIP, active CE1B (priority 110), standby CE1A; gateway of H12"
+CE2A,GigabitEthernet2,172.16.20.2/24,"VRF OVL, site LAN"
+CE2B,GigabitEthernet2,172.16.20.3/24,"VRF OVL, site LAN"
+HSRP site 2 group 1,GigabitEthernet2,172.16.20.1,"VIP, active CE2A (priority 110), standby CE2B; gateway of H21"
+HSRP site 2 group 2,GigabitEthernet2,172.16.20.254,"VIP, active CE2B (priority 110), standby CE2A; gateway of H22"
+CE3A,GigabitEthernet2,172.16.30.2/24,"VRF OVL, site LAN"
+CE3B,GigabitEthernet2,172.16.30.3/24,"VRF OVL, site LAN"
+HSRP site 3 group 1,GigabitEthernet2,172.16.30.1,"VIP, active CE3A (priority 110), standby CE3B; gateway of H31"
+HSRP site 3 group 2,GigabitEthernet2,172.16.30.254,"VIP, active CE3B (priority 110), standby CE3A; gateway of H32"
+H11,eth0,172.16.10.11/24,"gateway 172.16.10.1, MTU 1450"
+H12,eth0,172.16.10.12/24,"gateway 172.16.10.254, MTU 1450"
+H21,eth0,172.16.20.11/24,"gateway 172.16.20.1, MTU 1450"
+H22,eth0,172.16.20.12/24,"gateway 172.16.20.254, MTU 1450"
+H31,eth0,172.16.30.11/24,"gateway 172.16.30.1, MTU 1450"
+H32,eth0,172.16.30.12/24,"gateway 172.16.30.254, MTU 1450"
+S11,eth0,172.16.101.11/24,"gateway 172.16.101.1, MTU 1450, iperf3 -s ports 5201-5212"
+S12,eth0,172.16.101.12/24,"gateway 172.16.101.1, MTU 1450, iperf3 -s ports 5201-5212"
+S21,eth0,172.16.102.21/24,"gateway 172.16.102.1, MTU 1450, iperf3 -s ports 5201-5212"
+S22,eth0,172.16.102.22/24,"gateway 172.16.102.1, MTU 1450, iperf3 -s ports 5201-5212"
